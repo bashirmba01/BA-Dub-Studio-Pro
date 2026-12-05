@@ -4,6 +4,6 @@ Official Windows 64-bit desktop releases for **BA Dub Studio Pro** by **MBA Soft
 
 - **Official Website & Download:** https://dub.mbasofthub.com
 - **Ecosystem Hub:** https://mbasofthub.com
-- **Latest Installer:** `v3.0.1` (`MBA_SoftHub_BA_Dub_Studio_Pro_Setup_v3.0.1.exe`)
-- **Size:** `1106894862` bytes (`1055.62 MB`)
-- **SHA-256:** `99b4fb0e6e211b74d396f60640693d6ee26ac39029877906a3c880856eb4a159`
+- **Latest Installer:** `v3.1.0` (`MBA_SoftHub_BA_Dub_Studio_Pro_Setup_v3.1.0.exe`)
+- **Size:** `1118465735` bytes (`1066.65 MB`)
+- **SHA-256:** `a91f1aa85047d794afa0ea066745694063ac64a47531a5448f4f3a4779b59d95`
